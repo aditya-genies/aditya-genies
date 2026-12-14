@@ -45,12 +45,12 @@ text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helv
 <text x="392" y="148" font-size="15" class="m">AI Backend Engineer at Genies<tspan class="cursor"> ▍</tspan></text>
 </g>
 <g class="in" style="animation-delay:1.3s">
-<text x="392" y="232" font-size="30" font-weight="700" class="n">1,861</text>
+<text x="392" y="232" font-size="30" font-weight="700" class="n">1,865</text>
 <text x="392" y="254" font-size="12" class="m">contributions in the last 4 months</text>
 <text x="392" y="332" font-size="10" class="m">Aug 14</text>
 <text x="812" y="332" font-size="10" class="m" text-anchor="end">today</text>
 </g>
-<polygon points="392,316 392.0,311.2 415.3,302.7 438.7,306.4 462.0,304.2 485.3,308.6 508.7,301.4 532.0,309.9 555.3,293.1 578.7,304.6 602.0,304.7 625.3,299.4 648.7,284.6 672.0,268.0 695.3,279.8 718.7,280.0 742.0,291.8 765.3,310.8 788.7,283.3 812.0,315.8 812,316" fill="url(#fade)" class="in" style="animation-delay:2.4s"/>
-<polyline points="392.0,311.2 415.3,302.7 438.7,306.4 462.0,304.2 485.3,308.6 508.7,301.4 532.0,309.9 555.3,293.1 578.7,304.6 602.0,304.7 625.3,299.4 648.7,284.6 672.0,268.0 695.3,279.8 718.7,280.0 742.0,291.8 765.3,310.8 788.7,283.3 812.0,315.8" pathLength="1" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="draw" style="animation-delay:1.4s"/>
-<circle cx="812.0" cy="315.8" r="4" fill="#2a78d6" stroke="#ffffff" stroke-width="2" class="pop" style="animation-delay:2.6s"/>
+<polygon points="392,316 392.0,311.2 415.3,302.7 438.7,306.4 462.0,304.2 485.3,308.6 508.7,301.4 532.0,309.9 555.3,293.1 578.7,304.6 602.0,304.7 625.3,299.4 648.7,284.6 672.0,268.0 695.3,279.8 718.7,280.0 742.0,291.8 765.3,310.8 788.7,283.3 812.0,315.1 812,316" fill="url(#fade)" class="in" style="animation-delay:2.4s"/>
+<polyline points="392.0,311.2 415.3,302.7 438.7,306.4 462.0,304.2 485.3,308.6 508.7,301.4 532.0,309.9 555.3,293.1 578.7,304.6 602.0,304.7 625.3,299.4 648.7,284.6 672.0,268.0 695.3,279.8 718.7,280.0 742.0,291.8 765.3,310.8 788.7,283.3 812.0,315.1" pathLength="1" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="draw" style="animation-delay:1.4s"/>
+<circle cx="812.0" cy="315.1" r="4" fill="#2a78d6" stroke="#ffffff" stroke-width="2" class="pop" style="animation-delay:2.6s"/>
 </svg>
