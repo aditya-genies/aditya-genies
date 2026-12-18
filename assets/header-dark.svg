@@ -45,12 +45,12 @@ text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helv
 <text x="392" y="148" font-size="15" class="m">AI Backend Engineer at Genies<tspan class="cursor"> ▍</tspan></text>
 </g>
 <g class="in" style="animation-delay:1.3s">
-<text x="392" y="232" font-size="30" font-weight="700" class="n">1,840</text>
+<text x="392" y="232" font-size="30" font-weight="700" class="n">1,843</text>
 <text x="392" y="254" font-size="12" class="m">contributions in the last 4 months</text>
 <text x="392" y="332" font-size="10" class="m">Aug 19</text>
 <text x="812" y="332" font-size="10" class="m" text-anchor="end">today</text>
 </g>
-<polygon points="392,316 392.0,307.1 416.7,306.4 441.4,304.2 466.1,308.6 490.8,301.4 515.5,309.9 540.2,293.1 564.9,304.6 589.6,304.7 614.4,299.4 639.1,284.6 663.8,268.0 688.5,279.8 713.2,280.0 737.9,291.8 762.6,310.8 787.3,283.3 812.0,310.5 812,316" fill="url(#fade)" class="in" style="animation-delay:2.4s"/>
-<polyline points="392.0,307.1 416.7,306.4 441.4,304.2 466.1,308.6 490.8,301.4 515.5,309.9 540.2,293.1 564.9,304.6 589.6,304.7 614.4,299.4 639.1,284.6 663.8,268.0 688.5,279.8 713.2,280.0 737.9,291.8 762.6,310.8 787.3,283.3 812.0,310.5" pathLength="1" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="draw" style="animation-delay:1.4s"/>
-<circle cx="812.0" cy="310.5" r="4" fill="#3987e5" stroke="#0d1117" stroke-width="2" class="pop" style="animation-delay:2.6s"/>
+<polygon points="392,316 392.0,307.1 416.7,306.4 441.4,304.2 466.1,308.6 490.8,301.4 515.5,309.9 540.2,293.1 564.9,304.6 589.6,304.7 614.4,299.4 639.1,284.6 663.8,268.0 688.5,279.8 713.2,280.0 737.9,291.8 762.6,310.8 787.3,283.3 812.0,309.9 812,316" fill="url(#fade)" class="in" style="animation-delay:2.4s"/>
+<polyline points="392.0,307.1 416.7,306.4 441.4,304.2 466.1,308.6 490.8,301.4 515.5,309.9 540.2,293.1 564.9,304.6 589.6,304.7 614.4,299.4 639.1,284.6 663.8,268.0 688.5,279.8 713.2,280.0 737.9,291.8 762.6,310.8 787.3,283.3 812.0,309.9" pathLength="1" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="draw" style="animation-delay:1.4s"/>
+<circle cx="812.0" cy="309.9" r="4" fill="#3987e5" stroke="#0d1117" stroke-width="2" class="pop" style="animation-delay:2.6s"/>
 </svg>
